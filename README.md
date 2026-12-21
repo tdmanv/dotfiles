@@ -18,7 +18,7 @@ mv dotfiles-master
 
 ```
 # Mac
-homebrew install stow
+brew install stow
 
 #Linux
 sudo apt-get install stow
@@ -50,7 +50,7 @@ stow --dir "${HOME}/dotfiles/stow" --target "${HOME}" -v 5 zsh
 ## Configure tmux
 ```
 # Install Tmux (mac)
-homebrew install stow
+brew install tmux
 
 # Install Tmux (linux)
 sudo apt-get install tmux
